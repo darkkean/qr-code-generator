@@ -93,8 +93,12 @@
                     <input type="file" id="logo-upload" accept="image/png, image/jpeg, image/svg+xml">
                     <button id="remove-logo" class="text-button hidden">Remove Logo</button>
                 </div>
-                
-                <button id="download-btn" class="action-button">Download PNG</button>
+
+                <div class="button-row">
+                    <button id="save-preset-modal-btn" class="action-button secondary">Save Preset</button>
+                    <button id="manage-presets-modal-btn" class="action-button secondary">Manage Presets</button>
+                    <button id="download-btn" class="action-button">Download PNG</button>
+                </div>
             </div>
 
             <div class="preview-panel">
@@ -103,11 +107,59 @@
             </div>
         </main>
 
+        <!-- Modal Overlay -->
+        <div id="modal-overlay" class="modal-overlay hidden">
+            <!-- Save Preset Modal -->
+            <div id="save-preset-modal" class="modal hidden">
+                <div class="modal-header">
+                    <h3>Save Preset</h3>
+                    <button id="close-save-modal" class="modal-close">&times;</button>
+                </div>
+                <div class="modal-body">
+                    <div class="control-group">
+                        <label for="modal-preset-name">Preset Name</label>
+                        <input type="text" id="modal-preset-name" placeholder="Enter preset name..." maxlength="50">
+                    </div>
+                    <div class="modal-actions">
+                        <button id="confirm-save-preset" class="action-button">Save</button>
+                        <button id="cancel-save-preset" class="action-button secondary">Cancel</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Manage Presets Modal -->
+            <div id="manage-presets-modal" class="modal hidden">
+                <div class="modal-header">
+                    <h3>Manage Presets</h3>
+                    <button id="close-manage-modal" class="modal-close">&times;</button>
+                </div>
+                <div class="modal-body">
+                    <div class="preset-controls">
+                        <select id="modal-preset-select">
+                            <option value="">Choose a preset...</option>
+                        </select>
+                        <button id="modal-load-preset" class="action-button secondary">Load</button>
+                        <button id="modal-delete-preset" class="action-button danger">Delete</button>
+                    </div>
+                    <div class="preset-backup">
+                        <button id="modal-export-presets" class="action-button secondary">Export</button>
+                        <input type="file" id="modal-import-presets" accept=".json" style="display: none;">
+                        <label for="modal-import-presets" class="action-button secondary">Import</label>
+                    </div>
+                    <div class="modal-actions">
+                        <button id="close-manage-modal-btn" class="action-button secondary">Close</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
         <footer class="app-footer">
             <p>
                 <a href="https://x.com/FOSSpel" target="_blank" rel="noopener">Contact Me</a>
                 <span class="separator">|</span>
                  Built by <a href="https://github.com/FOSSpel" target="_blank" rel="noopener">FOSSpel</a>
+                <span class="separator">|</span>
+                 Forked by <a href="https://github.com/darkkean" target="_blank" rel="noopener">darkkean</a>
             </p>
         </footer>
     </div>

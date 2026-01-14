@@ -19,6 +19,13 @@ A fast, modern, and completely free QR code generator that runs entirely in your
     -   Customize QR code and background colors.
     -   Choose between square, dot, or rounded dot styles.
 -   **Branding:** Easily add your own logo to the center of the QR code.
+-   **Preset Management:**
+    -   Save unlimited QR code configurations with custom names.
+    -   Load saved presets instantly.
+    -   Delete unwanted presets.
+    -   Export all presets to a backup file.
+    -   Import presets from backup files.
+    -   All data stored locally in your browser.
 -   **High-Resolution Output:** Download your final QR code as a high-quality PNG file, suitable for both digital use and print.
 
 ## Tech Stack
@@ -33,4 +40,14 @@ A fast, modern, and completely free QR code generator that runs entirely in your
 1.  Navigate to the [generator page](https://FOSSpel.github.io/qr-code-generator/).
 2.  Enter the text or URL you wish to encode.
 3.  Use the intuitive controls to customize the appearance and add a logo if desired.
-4.  Click "Download PNG" to save your high-resolution QR code.
+4.  **Optional:** Save your configuration as a preset for later use by clicking "Save Preset".
+5.  **Optional:** Load previously saved presets using "Manage Presets".
+6.  Click "Download PNG" to save your high-resolution QR code.
+
+### Preset Management
+
+-   **Save Preset:** Click to save your current QR code configuration with a custom name.
+-   **Manage Presets:** Access a modal window to load, delete, export, or import your saved presets.
+-   **Export:** Download all presets as a JSON backup file.
+-   **Import:** Restore presets from a previously exported backup file.
+-   **Storage:** All presets are stored locally in your browser with no data sent to servers.
